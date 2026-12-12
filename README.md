@@ -150,20 +150,3 @@ Dockerfile      Production image
 docker-compose.yml
 ```
 
-## Screenshots
-
-### GitHub Actions
-![GitHub Actions success](docs/github-actions.png)
-
-### Docker Hub
-![Docker Hub push](docs/docker-hub.png)
-
-### Statistics on the dashboard
-![Statistics card](docs/stats-dashboard.png)
-
-### Playwright tests passing
-![Playwright tests](docs/playwright-tests.png)
-
-## Reflection
-
-See [REFLECTION.md](REFLECTION.md).
